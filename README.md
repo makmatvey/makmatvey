@@ -17,7 +17,7 @@ I'm a third-year student at **ITStep** and a 10th-grade student in Minsk.
 
 I started with **C++**, where I learned the fundamentals of programming and algorithmic thinking, and then moved on to **web development** with HTML, CSS and JavaScript. I regularly practice problem solving on Codewars and use Git and GitHub to manage my projects.
 
-**Current focus:** React and Angular, front-end development, Linux and Docker.
+**Current focus:** Express, fullstack development, then React and Angular, Linux and Docker.
 
 **Goal:** to grow into a professional software developer.
 
@@ -29,10 +29,20 @@ I started with **C++**, where I learned the fundamentals of programming and algo
   <img src="https://skillicons.dev/icons?i=cpp,js,html,css,bash,express&perline=9" alt="Tech Stack" />
 </p>
 
-## 🧰 Utilities
+## 🧰 Tools & technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,git,github,vercel,docker,arch,vite&perline=10" alt="Utilities" />
+  <img src="https://skillicons.dev/icons?i=nodejs,git,github,vercel,docker,vite&perline=10" alt="Utilities" />
+</p>
+
+## 🖥️ Operating systems
+<p>
+  <img src="https://skillicons.dev/icons?i=windows,arch,nix&perline=10" alt="Utilities" />
+</p>
+
+## 📝 Code editors & IDEs
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,webstorm&perline=10" alt="Utilities" />
 </p>
 
 ---
