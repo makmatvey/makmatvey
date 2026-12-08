@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=220&section=header&text=Hi,%20I'm%20Matvey!&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20developer%20in%20training%20%7C%20Minsk&descAlignY=58&descSize=20" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=150&section=header&text=Hi,%20I'm%20Matvey!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20in%20Training%20Minsk&descAlignY=0&descSize=16" width="100%" alt="header" />
 
 <br/>
 
@@ -46,6 +46,11 @@ I started with **C++**, where I learned the fundamentals of programming and algo
 </p>
 
 ---
+
+### 📅 Events
+
+- **[LBSU Hackathon](https://www.lbsuhack.by/)**  
+  <sub>Participation · 2026</sub>
 
 <div align="center">
 
