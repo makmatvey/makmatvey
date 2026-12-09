@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=150&section=header&text=Hi,%20I'm%20Matvey!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20in%20Training%20Minsk&descAlignY=0&descSize=16" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=150&section=header&text=Hi,%20I'm%20Matvey!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20developer%20in%20Training&descAlignY=0&descSize=16" width="100%" alt="header" />
 
 <br/>
 
