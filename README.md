@@ -49,8 +49,11 @@ I started with **C++**, where I learned the fundamentals of programming and algo
 
 ### 📅 Events
 
-- **[LBSU Hackathon](https://www.lbsuhack.by/)**  
+- **[LBSU Hackathon](https://www.lbsuhack.by/)**<br>
   <sub>Participation · 2026</sub>
+
+- **[PROD Olympiad](https://prodcontest.com/)** · [Certificate ↗](./prod-certificate.pdf)<br>
+  <sub>Participation · 2026–2027</sub>
 
 <div align="center">
 
