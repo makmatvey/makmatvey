@@ -42,7 +42,7 @@ I started with **C++**, where I learned the fundamentals of programming and algo
 
 ## 📝 Code editors & IDEs
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,webstorm&perline=10" alt="Utilities" />
+  <img src="https://skillicons.dev/icons?i=vscode,vscodium,visualstudio,webstorm&perline=10" alt="Utilities" />
 </p>
 
 ---
