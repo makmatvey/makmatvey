@@ -53,7 +53,7 @@ I started with basic **Python** and **C++**, where I learned the fundamentals of
   <sub>Participation · 2026</sub>
 
 - **[PROD Olympiad](https://prodcontest.com/)** · [Certificate ↗](./prod-certificate.pdf)<br>
-  <sub>Participation · 2026–2027</sub>
+  <sub>Цinner of the first selection stage · 2026–2027</sub>
 
 <div align="center">
 
