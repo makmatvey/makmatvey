@@ -17,7 +17,7 @@ I'm a third-year student at **ITStep** and a 10th-grade student in Minsk.
 
 I started with basic **Python** and **C++**, where I learned the fundamentals of programming and algorithmic thinking, and then moved on to **web development** with HTML, CSS and JavaScript. I practice problem solving on Codewars and use Git and GitHub to manage my projects.
 
-**Current focus:** Express, fullstack development, also I interested in DevOps (now I'm learning Linux).
+**Current focus:** Express, fullstack development, also I interested in DevOps (now I'm learning Linux and processes).
 
 **Goal:** to grow into a professional software developer.
 
