@@ -1,39 +1,67 @@
+<!-- ===================== HEADER ===================== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00d4ff&height=150&section=header&text=Hi,%20I'm%20Matvey!&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20developer%20in%20training&descAlignY=0&descSize=16" width="100%" alt="header" />
+
+<br/>
+
+![Location](https://img.shields.io/badge/Minsk-Belarus-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+</div>
+
+---
+
+## 👨‍💻 About me
+
+I'm a third-year student at **ITStep** and a 10th-grade student in Minsk.
+
+I started with basic **Python** and **C++**, where I learned the fundamentals of programming and algorithmic thinking, and then moved on to **web development** with HTML, CSS and JavaScript. I practice problem solving on Codewars and use Git and GitHub to manage my projects.
+
+**Current focus:** Express, fullstack development, also I interested in DevOps (now I'm learning Linux and processes).
+
+**Goal:** to grow into a professional software developer.
+
+---
+
+## 🛠️ Tech stack
+
 <p>
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/hero-small.svg" />
-    <img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/hero.svg" width="100%" alt="Matsvey Makushenka · Frontend → DevSecOps" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,html,css,bash&perline=9" alt="Tech Stack" />
 </p>
 
-I'm a frontend student at ITSTEP in Minsk looking for a **DevSecOps internship**.<br />
-I use GitHub Actions to flag vulnerable npm packages and test Docker images before release.
+## 🧰 Tools & technologies
 
 <p>
-  <a href="https://t.me/iqqmaxxingg"><img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/telegram.svg" width="131" alt="Message me on Telegram" /></a>
-  <a href="https://www.linkedin.com/in/matsvey-makushenka-a296b0385"><img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/linkedin.svg" width="123" alt="Connect on LinkedIn" /></a>
+  <img src="https://skillicons.dev/icons?i=nodejs,git,vercel,vite,docker,express&perline=10" alt="Utilities" />
 </p>
 
-## <img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/cube.svg" width="25" alt="" /> [PARRA](https://github.com/makmatvey/node-express-project) · School app
-
-I built a **Node.js and Express** app that helps teachers manage homework, grades and attendance.
-
+## 🖥️ Operating systems
 <p>
-  <a href="https://github.com/makmatvey/node-express-project/blob/master/.github/workflows/ci.yml">
-    <picture>
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/release-small.svg" />
-      <img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/release.svg" width="100%" alt="View the GitHub Actions workflow for API tests, Docker build, container checks and image publishing" />
-    </picture>
-  </a>
+  <img src="https://skillicons.dev/icons?i=windows,arch,nix&perline=10" alt="Utilities" />
 </p>
 
-- **Data integrity.** My [tests for 11 API resources](https://github.com/makmatvey/node-express-project/blob/master/test/api.test.js) verify that saved changes survive a server restart.
-- **Container checks.** CI verifies that the [container](https://github.com/makmatvey/node-express-project/blob/master/Dockerfile) runs as the non-root user `node` and passes its HTTP health check. The [workflow](https://github.com/makmatvey/node-express-project/blob/master/.github/workflows/ci.yml) then publishes that same image to GitHub Container Registry.
+## 📝 Code editors & IDEs
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,vscodium,visualstudio,webstorm&perline=10" alt="Utilities" />
+</p>
 
-## <img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/browser.svg" width="25" alt="" /> [Portfolio](https://github.com/makmatvey/my-web-page) · CI/CD
+---
 
-I added a [dependency check](https://github.com/makmatvey/my-web-page/blob/main/.github/workflows/ci.yml) to my **React and TypeScript** site. If `npm audit` finds a vulnerability rated moderate or higher, deployment stops. Only the deploy job has write access to GitHub Pages.
+### 📅 Events
 
-## <img src="https://raw.githubusercontent.com/makmatvey/makmatvey/32a1376072340413688c3efce4f79434e0314822/assets/award.svg" width="25" alt="" /> Teamwork & awards
+- **[LBSU Hackathon](https://www.lbsuhack.by/)**<br>
+  <sub>Participation · 2026</sub>
 
-- **[Klasna](https://github.com/makmatvey/edtech-frontend)** · Our team of four built a school portal at the LBSU Hackathon. I worked on sign-in and the teacher and student dashboards.
-- **[PROD Olympiad 2026](https://github.com/makmatvey/makmatvey/blob/main/prod_certificate_win_1st.pdf)** · Prizewinner in the first qualifying round.
+- **[PROD Olympiad](https://prodcontest.com/)** · [Certificate ↗](./prod_certificate_win_1st.pdf)<br>
+  <sub>Winner of the 1st selection stage · 2026–2027</sub>
+
+<div align="center">
+
+<a href="https://github.com/makmatvey"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.codewars.com/users/makmatvey"><img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars" /></a>
+<a href="https://t.me/iqqmaxxingg"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://www.linkedin.com/in/matsvey-makushenka-a296b0385"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyeiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
